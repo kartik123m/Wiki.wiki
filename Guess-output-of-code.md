@@ -1,6 +1,7 @@
 https://www.geeksforgeeks.org/order-execution-initialization-blocks-constructors-java/
 
 
+```
 
 // Java code to illustrate order of
 // execution of constructors, static
@@ -41,3 +42,5 @@ class GFG {
         new GFG(8);
     }
 }
+
+```
